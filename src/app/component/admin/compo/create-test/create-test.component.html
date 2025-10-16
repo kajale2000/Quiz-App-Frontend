@@ -1,0 +1,35 @@
+<div class="bg" >
+    <div class="parent">
+        <div class="child">
+            <div class="imgDiv">
+                <h1 class="">create Test</h1>
+            </div>
+            <form action="" [formGroup]="testForm" (ngSubmit)="submitForm()">
+            
+                <div class="form-group">
+                    <!-- <label for="exampleFormControlInput1">Email address</label> -->
+                    <input type="text" class="form-control" formControlName="title" id="exampleFormControlInput1" placeholder="Title" 
+                        [ngClass]="{'is-invalid': testForm.get('title')?.invalid && testForm.get('title')?.touched}"  required>     
+                </div>
+               
+                <div class="form-group">
+                    <!-- <label for="exampleFormControlTextarea1">Example textarea</label> -->
+                    <input type="text" class="form-control" formControlName="time" id="exampleFormControlInput2" placeholder="Time seconds for question"
+                        [ngClass]="{'is-invalid': testForm.get('time')?.invalid && testForm.get('time')?.touched}" required>
+                </div>
+
+                 
+                <div class="form-group">
+                    <!-- <label for="exampleFormControlTextarea1">Example textarea</label> -->
+                    <textarea type="text" class="form-control" formControlName="description" id="exampleFormControlInput2" placeholder="Description"
+                        [ngClass]="{'is-invalid': testForm.get('description')?.invalid && testForm.get('description')?.touched}" required></textarea>
+                </div>
+
+                <div class="text-btn">
+                <button type="submit" class="btn">Submit</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>

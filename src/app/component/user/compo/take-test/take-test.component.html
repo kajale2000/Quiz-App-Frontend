@@ -1,0 +1,47 @@
+
+
+<div class="parent">
+    
+    <div class="time-container">
+        <div class="timer"> 
+           <strong>Time Remaining :</strong> {{getFormattedTime()}}
+        </div>
+    </div>
+
+    <form action="" >
+        <div class="question" *ngFor="let question of question">
+            <h5>{{question.questionText}}</h5>
+
+            <div>
+                <label for="">
+                    <input type="radio" name="question{{question.id}}" (change)="onAnswerChange(question.id,question.optionA)">
+                    {{question.optionA}}
+                </label>
+            </div>
+
+            <div>
+                <label for="">
+                    <input type="radio" name="question{{question.id}}" (change)="onAnswerChange(question.id,question.optionB)">
+                    {{question.optionB}}
+                </label>
+            </div>
+
+            <div>
+                <label for="">
+                    <input type="radio" name="question{{question.id}}" (change)="onAnswerChange(question.id,question.optionC)">
+                    {{question.optionC}}
+                </label>
+            </div>
+
+            <div>
+                <label for="">
+                    <input type="radio" name="question{{question.id}}" (change)="onAnswerChange(question.id,question.optionD)">
+                    {{question.optionD}}
+                </label>
+            </div>
+        </div>
+        <div class="text-end ">
+            <button type="button"  (click)="submitAnswers()"  class="btn btn-primary">Submit Answer</button>
+        </div>
+    </form>
+</div>

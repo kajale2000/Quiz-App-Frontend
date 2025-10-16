@@ -1,0 +1,48 @@
+.parent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* min-height: 100vh; */
+  background: #f8f9fa;
+  padding: 20px;
+}
+
+form {
+  padding: 30px 40px;
+  border-radius: 16px;
+  max-width: 800px;
+  width: 100%;
+}
+
+.question {
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fffefe;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.question h5 {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  padding: 7px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+ 
+}
+
+label:hover {
+  background-color: #dfe0e1;
+  border-color: #c6ced6;
+}
+input[type="radio"] {
+  margin-right: 10px;
+  accent-color:#5d656c ;
+}

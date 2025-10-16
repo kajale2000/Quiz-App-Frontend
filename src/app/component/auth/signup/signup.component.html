@@ -1,0 +1,45 @@
+<div class="bg" >
+    <div class="parent">
+        <div class="child">
+            <div class="imgDiv">
+                <h1 class="">Sign Up</h1>
+            </div>
+            <form action="" [formGroup]="validateForm" (ngSubmit)="submitForm()">
+            
+                <div class="form-group">
+                    <!-- <label for="exampleFormControlInput1">Email address</label> -->
+                    <input type="email" class="form-control" formControlName="email" id="exampleFormControlInput1" placeholder="name@example.com" 
+                        [ngClass]="{'is-invalid': validateForm.get('email')?.invalid && validateForm.get('email')?.touched}"  required>
+                        <div *ngIf="validateForm.get('email')?.hasError('email') && validateForm.get('email')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 150;">
+                        entered valid email.
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <!-- <label for="exampleFormControlTextarea1">Example textarea</label> -->
+                    <input type="password" class="form-control" formControlName="password" id="exampleFormControlInput2" placeholder="Password"
+                        [ngClass]="{'is-invalid': validateForm.get('password')?.invalid && validateForm.get('password')?.touched}" required>
+                        <div *ngIf="validateForm.get('password')?.hasError('pattern') && validateForm.get('password')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 150;">
+                        Password must be at least 6 characters, include letters, numbers, and a special character.
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <!-- <label for="exampleFormControlTextarea1">Example textarea</label> -->
+                    <input type="text" class="form-control" formControlName="name" id="exampleFormControlInput3" placeholder="Name" 
+                        [ngClass]="{'is-invalid': validateForm.get('name')?.invalid && validateForm.get('name')?.touched}" required>
+                        <div *ngIf="validateForm.get('name')?.hasError('required') && validateForm.get('name')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 150;">
+                        Name is Empty.
+                    </div>
+                </div>
+
+                <button type="submit" class="btn">Register</button>
+                Or <a routerLink="/login">Login Now !</a>
+
+            </form>
+        </div>
+    </div>
+</div>

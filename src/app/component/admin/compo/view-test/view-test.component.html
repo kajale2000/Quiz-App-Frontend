@@ -1,0 +1,35 @@
+<div class="parent">
+    <form action="">
+        <div class="question" *ngFor="let question of question">
+            <h5>{{question.questionText}}</h5>
+
+            <div>
+                <label for="">
+                    <input type="radio" name="question{{question.id}}">
+                    {{question.optionA}}
+                </label>
+            </div>
+
+            <div>
+                <label for="">
+                    <input type="radio" name="question{{question.id}}">
+                    {{question.optionB}}
+                </label>
+            </div>
+
+            <div>
+                <label for="">
+                    <input type="radio" name="question{{question.id}}">
+                    {{question.optionC}}
+                </label>
+            </div>
+
+            <div>
+                <label for="">
+                    <input type="radio" name="question{{question.id}}">
+                    {{question.optionD}}
+                </label>
+            </div>
+        </div>
+    </form>
+</div>

@@ -1,0 +1,18 @@
+<div class="main">
+    <div class="row">
+        <div class="col">
+            <span *ngFor="let test of tests">
+                <div class="card" >
+                   
+                    <div class="card-body">
+                        <h5 class="card-title">{{test.title}}</h5>
+                        <p class="card-text"><strong>Time : </strong>{{getFormattedTime(test.time)}}</p>
+                        <p class="card-text"><strong>Description : </strong>{{test.description}}</p>
+                        
+                        <button clbuttonss="btn btn-primary" routerLink="/user/take-test/{{test.id}}">Start Test</button>
+                    </div>
+                </div>
+            </span>
+        </div>
+    </div>
+</div>

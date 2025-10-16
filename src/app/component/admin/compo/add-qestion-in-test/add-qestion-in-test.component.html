@@ -1,0 +1,68 @@
+<div class="bg">
+<div class="parent">
+    <div class="child">
+        <form action="" [formGroup]="questionForm" (ngSubmit)="submitForm()">
+            <div class="imgDiv">
+                <h1 class="">Add Question</h1>
+            </div>
+            <div class="form-group">
+                <label for="formGroupExampleInput">Question Title</label>
+                <input type="text" class="form-control" formControlName="questionText" id="formGroupExampleInput" placeholder="Question Title"
+                 [ngClass]="{'is-invalid': questionForm.get('questionText')?.invalid && questionForm.get('questionText')?.touched}"  required>
+                    <div *ngIf="questionForm.get('questionText')?.hasError('required') && questionForm.get('questionText')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 250;">
+                        enter Question.
+                    </div>
+            </div>
+            <div class="form-group">
+                <label for="formGroupExampleInput2">OptionA</label>
+                <input type="text" class="form-control" formControlName="optionA" id="formGroupExampleInput2" placeholder="OptionA"
+                 [ngClass]="{'is-invalid': questionForm.get('optionA')?.invalid && questionForm.get('optionA')?.touched}"  required>
+                    <div *ngIf="questionForm.get('optionA')?.hasError('required ') && questionForm.get('optionA')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 250;">
+                        entered OptionA.
+                    </div>
+            </div>
+            <div class="form-group">
+                <label for="formGroupExampleInput3">OptionB</label>
+                <input type="text" class="form-control" formControlName="optionB" id="formGroupExampleInput3" placeholder="OptionB"
+                [ngClass]="{'is-invalid': questionForm.get('optionB')?.invalid && questionForm.get('optionB')?.touched}"  required>
+                    <div *ngIf="questionForm.get('optionB')?.hasError('required') && questionForm.get('optionB')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 250;">
+                        entered OptionB.
+                    </div>
+            </div>
+            <div class="form-group">
+                <label for="formGroupExampleInput4">OptionC</label>
+                <input type="text" class="form-control" formControlName="optionC" id="formGroupExampleInput4" placeholder="OptionC"
+                [ngClass]="{'is-invalid': questionForm.get('optionC')?.invalid && questionForm.get('optionC')?.touched}"  required>
+                    <div *ngIf="questionForm.get('optionC')?.hasError('required') && questionForm.get('optionC')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 250;">
+                        entered OptionC.
+                    </div>
+            </div>
+            <div class="form-group">
+                <label for="formGroupExampleInput5">OptionD</label>
+                <input type="text" class="form-control" formControlName="optionD" id="formGroupExampleInput5" placeholder="OptionD"
+                [ngClass]="{'is-invalid': questionForm.get('optionD')?.invalid && questionForm.get('optionD')?.touched}"  required>
+                    <div *ngIf="questionForm.get('optionD')?.hasError('required ') && questionForm.get('optionD')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 250;">
+                        entered OptionD.
+                    </div>
+            </div>
+            <div class="form-group">
+                <label for="formGroupExampleInput6">Correct Option</label>
+                <input type="text" class="form-control" formControlName="correctOption" id="formGroupExampleInput6" placeholder="Correct Option"
+                [ngClass]="{'is-invalid': questionForm.get('correctOption')?.invalid && questionForm.get('correctOption')?.touched}"  required>
+                    <div *ngIf="questionForm.get('correctOption')?.hasError('required') && questionForm.get('correctOption')?.touched" 
+                        class="text-danger " style="font-size: 10px;font-weight: 250;">
+                        entered correct Option.
+                    </div>
+            </div>
+            <div class="text-btn">
+                <button type="submit" class="btn" [disabled]="questionForm.invalid">Submit</button>
+            </div>
+        </form>
+    </div>
+</div>
+</div>
